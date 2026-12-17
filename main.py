@@ -17,7 +17,7 @@ CANDIDATES = [
     {
         "line": (
             "Day seven. I am not wilting, I am bowing. There is a difference, and "
-            "we both know whose fault it is."
+            "we both know who forgot the watering can."
         ),
         "laugh": 10,
     },
